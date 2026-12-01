@@ -69,6 +69,10 @@ python -m unittest test_ex02_knowledge_graph_bfs -v
 - cap the number of neighbors expanded per node, and explain what that protects against
 - treat edges as two-way, and predict which new nodes appear from `Embeddings`
 
+## Step-by-Step Algorithms
+
+Every lesson in this chapter is written out as numbered, language-neutral steps in [resources/Algorithms.md](../../resources/Algorithms.md#05---mini-projects). Write the steps from memory, check them against that file, then rebuild the code from your steps.
+
 ## Java-Only Material
 
 [Ex01SimpleVectorSearchDemo.java](../../Java/05-mini-projects/Ex01SimpleVectorSearchDemo.java) adds a timing benchmark showing where linear scan breaks down. It has no Python version yet.

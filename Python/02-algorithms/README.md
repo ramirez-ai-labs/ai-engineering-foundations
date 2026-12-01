@@ -47,6 +47,10 @@ The Two Sum tests run every case against both versions, and the merge sort tests
 - `ex03_two_sum.py`: return all unique pairs instead of one pair
 - `ex04_merge_sort.py`: sort an already sorted list and a list with duplicates
 
+## Step-by-Step Algorithms
+
+Every lesson in this chapter is written out as numbered, language-neutral steps in [resources/Algorithms.md](../../resources/Algorithms.md#02---algorithms). Write the steps from memory, check them against that file, then rebuild the code from your steps.
+
 ## Exit Criteria
 
 Move on when you can explain why one algorithm is faster than another, name each algorithm's preconditions, and walk through an example by hand.
