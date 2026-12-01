@@ -134,6 +134,10 @@ Then read `RestApiDesignNotes.md` to connect the demos to actual service design.
 - capstone: combine `Ex05LRUCache.java` and `Ex02InMemoryCache.java` into a cache with both a TTL and a maximum size, with tests for each eviction path
 - translate the REST notes into a small mock API spec
 
+## Step-by-Step Algorithms
+
+Every lesson in this chapter is written out as numbered, language-neutral steps in [resources/Algorithms.md](../../resources/Algorithms.md#03---systems). Write the steps from memory, check them against that file, then rebuild the code from your steps.
+
 ## Exit Criteria
 
 You are ready to move on when you can:

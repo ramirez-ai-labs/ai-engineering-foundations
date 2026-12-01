@@ -33,6 +33,10 @@ If a learner finishes a mini-project without seeing that chain, the project is m
 | `Ex01SimpleVectorSearchDemo.java` | arrays, cosine similarity, sorting, benchmarking | exact vs. approximate nearest-neighbor search; scale breaking point for linear scan |
 | `Ex02KnowledgeGraphBFS.java` | graph, BFS, adjacency representation | graph-based retrieval; expanding context beyond direct semantic matches |
 
+## Step-by-Step Algorithms
+
+Every lesson in this chapter is written out as numbered, language-neutral steps in [resources/Algorithms.md](../../resources/Algorithms.md#05---mini-projects). Write the steps from memory, check them against that file, then rebuild the code from your steps.
+
 ## Project Ideas
 
 ### 1. Search Service With Caching

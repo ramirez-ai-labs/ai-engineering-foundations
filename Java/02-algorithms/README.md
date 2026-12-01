@@ -115,6 +115,10 @@ java AlgorithmsTests
 - `Ex03TwoSum.java`: return all unique pairs instead of one pair
 - `Ex04MergeSort.java`: sort an already sorted array and confirm the output stays correct
 
+## Step-by-Step Algorithms
+
+Every lesson in this chapter is written out as numbered, language-neutral steps in [resources/Algorithms.md](../../resources/Algorithms.md#02---algorithms). Write the steps from memory, check them against that file, then rebuild the code from your steps.
+
 ## Exit Criteria
 
 Move on when you can:

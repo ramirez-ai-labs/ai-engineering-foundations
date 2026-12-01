@@ -59,6 +59,10 @@ The cache, rate limiter, and token bucket demos pause for a second or two, so th
 - `ex05_lru_cache.py`: rewrite it with `OrderedDict`, and confirm the tests still pass
 - capstone: combine `ex05_lru_cache.py` and `ex02_in_memory_cache.py` into a cache with both a TTL and a maximum size, with tests for each eviction path
 
+## Step-by-Step Algorithms
+
+Every lesson in this chapter is written out as numbered, language-neutral steps in [resources/Algorithms.md](../../resources/Algorithms.md#03---systems). Write the steps from memory, check them against that file, then rebuild the code from your steps.
+
 ## Exit Criteria
 
 Move on when you can explain what each example simplifies and where each concept fits in a real AI platform.

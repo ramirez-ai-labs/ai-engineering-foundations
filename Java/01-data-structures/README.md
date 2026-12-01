@@ -181,6 +181,10 @@ After reading each file, try one or two small extensions:
 - `Ex04TreeBasics.java`: return level-order as a list of levels (`[[4], [2, 6], [1, 3, 5]]`), then write `isValidBST`
 - `Ex05GraphDFSAndBFS.java`: change `dfs` so it prints the same order as `dfsRecursive`
 
+## Step-by-Step Algorithms
+
+Every lesson in this chapter is written out as numbered, language-neutral steps in [resources/Algorithms.md](../../resources/Algorithms.md#01---data-structures). Write the steps from memory, check them against that file, then rebuild the code from your steps.
+
 ## Exit Criteria
 
 You are ready to move on when you can:

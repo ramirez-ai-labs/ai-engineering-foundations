@@ -55,6 +55,10 @@ The tests cover the linked list, tree, and graph files. The array and hash map f
 - `ex04_tree_basics.py`: return level-order as a list of levels (`[[4], [2, 6], [1, 3, 5]]`), then write `is_valid_bst`
 - `ex05_graph_dfs_and_bfs.py`: change `dfs` so it prints the same order as `dfs_recursive`
 
+## Step-by-Step Algorithms
+
+Every lesson in this chapter is written out as numbered, language-neutral steps in [resources/Algorithms.md](../../resources/Algorithms.md#01---data-structures). Write the steps from memory, check them against that file, then rebuild the code from your steps.
+
 ## Exit Criteria
 
 Move on when you can describe the key time complexities, trace the code by hand, and change a file without breaking it.

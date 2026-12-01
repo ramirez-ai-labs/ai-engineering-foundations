@@ -22,7 +22,11 @@ The purpose of `resources/` is to support the numbered learning path, not to rep
 
 ## Current Files
 
-None yet. This README describes what belongs here. Until companion notes are added, the chapter READMEs and the notes in `Java/04-ai-foundations/` are the study material.
+| File | What It Holds |
+|---|---|
+| [Algorithms.md](Algorithms.md) | every lesson's algorithm as numbered, language-neutral steps, for chapters 01, 02, 03 and 05 |
+
+The chapter READMEs and the notes in `Java/04-ai-foundations/` remain the main study material.
 
 ## Recommendation
 
